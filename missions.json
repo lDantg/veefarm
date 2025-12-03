@@ -1,0 +1,12 @@
+{
+  "dailyPool": [
+    { "id": "d_harv_turnip", "desc": "Harvest 10 Turnips", "type": "harvest", "targetId": "turnip", "amount": 10, "reward": 100 },
+    { "id": "d_sell_egg", "desc": "Sell 5 Eggs", "type": "sell", "targetId": "egg", "amount": 5, "reward": 150 },
+    { "id": "d_fish_common", "desc": "Catch 3 Common Fish", "type": "catch", "targetId": "common_fish", "amount": 3, "reward": 120 },
+    { "id": "d_mine_stone", "desc": "Mine 10 Stones", "type": "mine", "targetId": "stone", "amount": 10, "reward": 80 }
+  ],
+  "weeklyPool": [
+    { "id": "w_harv_potato", "desc": "Harvest 100 Potatoes", "type": "harvest", "targetId": "potato", "amount": 100, "reward": 2000 },
+    { "id": "w_sell_milk", "desc": "Sell 50 Milk", "type": "sell", "targetId": "milk", "amount": 50, "reward": 3000 }
+  ]
+}
