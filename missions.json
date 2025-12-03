@@ -7,6 +7,6 @@
   ],
   "weeklyPool": [
     { "id": "w_harv_potato", "desc": "Harvest 100 Potatoes", "type": "harvest", "targetId": "potato", "amount": 100, "reward": 2000 },
-    { "id": "w_sell_milk", "desc": "Sell 50 Milk", "type": "sell", "targetId": "milk", "amount": 50, "reward": 3000 }
+    { "id": "w_sell_milk", "desc": "Sell 100 Milk", "type": "sell", "targetId": "milk", "amount": 100, "reward": 3000 }
   ]
 }
